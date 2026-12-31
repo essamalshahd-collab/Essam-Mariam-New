@@ -1,93 +1,231 @@
+
 <!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f8e9e8">
-  <title>Essam & Mariam | حكايتنا</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f8e9e8">
+<title>Essam & Mariam | حكايتنا</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
-  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
-  <header class="topbar">
-    <a class="brand" href="#home">E <span>♥</span> M</a>
-    <nav><a href="#story">حكايتنا</a><a href="#memories">ذكرياتنا</a><a href="#notes">رسائل</a></nav>
-    <a class="nav-cta" href="#memories">لحظاتنا <span>↗</span></a>
-  </header>
 
-  <main id="home">
-    <section class="hero">
-      <div class="hero-copy">
-        <div class="eyebrow"><i></i> A LITTLE PLACE FOR OUR BIG STORY</div>
-        <p class="overline">كل الحكايات الحلوة بتبدأ بلحظة...</p>
-        <h1>Essam <em>&</em><br>Mariam</h1>
-        <p class="hero-text">مش مجرد صور وذكريات؛ دي حكايتنا إحنا، بكل تفاصيلها الصغيرة اللي بتخلّي الأيام مميزة.</p>
-        <div class="hero-actions"><a class="primary-btn" href="#story">اكتشف حكايتنا <span>←</span></a><a class="text-btn" href="#memories">شوف الذكريات</a></div>
-      </div>
-      <div class="hero-art">
-        <div class="photo-frame">
-          <div class="photo-placeholder"><span class="sun">✳</span><span class="placeholder-heart">♥</span><p>YOUR FAVORITE<br>MEMORY GOES HERE</p><small>01 · 10 · 2026</small></div>
-          <div class="frame-caption">you & me, always.</div>
-        </div>
-        <span class="float-note note-one">our little universe ♡</span>
-        <span class="float-note note-two">made with love</span>
-        <span class="scribble">♡</span>
-      </div>
-      <div class="scroll-hint">SCROLL TO EXPLORE <span>↓</span></div>
-    </section>
+<div class="ambient ambient-one"></div>
+<div class="ambient ambient-two"></div>
 
-    <section class="story section" id="story">
-      <div class="section-kicker">01 — OUR STORY</div>
-      <div class="story-grid">
-        <div><h2>من يوم ما<br><em>بدأت الحكاية.</em></h2></div>
-        <div class="story-copy"><p>في يوم 1 أكتوبر 2026 بدأت حكاية جديدة، ومع كل يوم بيعدّي بنضيف فصل جديد لذكرياتنا. المكان ده معمول عشان يفضل فاكرنا بكل لحظة حلوة.</p><div class="date-chip">✦ &nbsp; 1 OCTOBER 2026</div></div>
-      </div>
-      <div class="counter-card">
-        <div><span class="counter-label">بقالنا مع بعض</span><strong id="days">—</strong><span class="counter-unit">يوم من الحكاية الحلوة</span></div>
-        <div class="counter-heart">♥</div>
-        <div class="counter-side">AND COUNTING<br><b>∞</b></div>
-      </div>
-    </section>
+<header class="topbar">
+  <a class="brand" href="#home">E <span>♥</span> M</a>
+  <nav>
+    <a href="#story">حكايتنا</a>
+    <a href="#memories">ذكرياتنا</a>
+    <a href="#notes">رسائل</a>
+  </nav>
+  <a class="nav-cta" href="#memories">لحظاتنا ♡</a>
+</header>
 
-    <section class="memories section" id="memories">
-      <div class="section-kicker">02 — THE LITTLE MOMENTS</div>
-      <div class="section-heading"><div><h2>ذكريات <em>بتعيش.</em></h2><p>كل صورة وراها حكاية، وكل لحظة ليها مكان هنا.</p></div>
-        <label class="upload-btn">＋ أضف ذكرى<input id="mediaInput" type="file" accept="image/*,video/*" multiple hidden></label>
+<main id="home">
+
+<section class="hero">
+  <div class="hero-copy">
+    <div class="eyebrow">♡ A LITTLE PLACE FOR OUR STORY</div>
+    <p class="overline">كل الحكايات الحلوة بتبدأ بلحظة...</p>
+
+    <h1>Essam <em>&</em><br>Mariam</h1>
+
+    <p class="hero-text">
+      مش مجرد صور وذكريات؛ دي حكايتنا إحنا،
+      بكل تفاصيلها الصغيرة اللي بتخلّي الأيام مميزة.
+    </p>
+
+    <div class="hero-actions">
+      <a class="primary-btn" href="#story">اكتشف حكايتنا ←</a>
+      <a class="text-btn" href="#memories">شوف الذكريات</a>
+    </div>
+  </div>
+
+  <div class="hero-art">
+    <div class="photo-frame">
+      <div class="photo-placeholder">
+        <span class="sun">✳</span>
+        <span class="placeholder-heart">♥</span>
+        <p>YOUR FAVORITE<br>MEMORY GOES HERE</p>
+        <small>01 · 10 · 2026</small>
       </div>
-      <div class="gallery" id="gallery">
-        <div class="memory-card memory-feature"><div class="memory-art art-rose"><span>01</span><b>Our<br>beginning</b><i>♡</i></div><div class="memory-meta"><b>البداية</b><span>01.10.2026</span></div></div>
-        <div class="memory-card"><div class="memory-art art-sand"><span>02</span><b>Little<br>things</b><i>✳</i></div><div class="memory-meta"><b>تفاصيل صغيرة</b><span>لحظاتنا</span></div></div>
-        <div class="memory-card"><div class="memory-art art-plum"><span>03</span><b>Just<br>us</b><i>♥</i></div><div class="memory-meta"><b>إحنا وبس</b><span>ذكريات خاصة</span></div></div>
+      <div class="frame-caption">you & me, always.</div>
+    </div>
+    <span class="float-note note-one">our little universe ♡</span>
+    <span class="float-note note-two">made with love</span>
+  </div>
+</section>
+
+<section class="story section" id="story">
+  <div class="section-kicker">01 — OUR STORY</div>
+
+  <div class="story-grid">
+    <div>
+      <h2>من يوم ما<br><em>بدأت الحكاية.</em></h2>
+    </div>
+
+    <div class="story-copy">
+      <p>
+        في يوم 1 أكتوبر 2026 بدأت حكاية جديدة،
+        ومع كل يوم بيعدّي بنضيف فصل جديد لذكرياتنا.
+        المكان ده معمول عشان يفضل فاكرنا بكل لحظة حلوة.
+      </p>
+      <div class="date-chip">✦ 1 OCTOBER 2026</div>
+    </div>
+  </div>
+
+  <div class="counter-card">
+    <div>
+      <span class="counter-label">بقالنا مع بعض</span>
+      <strong id="days">0</strong>
+      <span class="counter-unit">يوم من الحكاية الحلوة</span>
+    </div>
+    <div class="counter-heart">♥</div>
+    <div class="counter-side">AND COUNTING<br><b>∞</b></div>
+  </div>
+</section>
+
+<section class="memories section" id="memories">
+  <div class="section-kicker">02 — THE LITTLE MOMENTS</div>
+
+  <div class="section-heading">
+    <div>
+      <h2>ذكريات <em>بتعيش.</em></h2>
+      <p>كل صورة وراها حكاية، وكل لحظة ليها مكان هنا.</p>
+    </div>
+
+    <label class="upload-btn">
+      ＋ أضف ذكرى
+      <input id="mediaInput" type="file"
+      accept="image/*,video/*" multiple hidden>
+    </label>
+  </div>
+
+  <div class="gallery" id="gallery">
+    <div class="memory-card">
+      <div class="memory-art art-rose">
+        <span>01</span>
+        <b>Our<br>beginning</b>
+        <i>♡</i>
       </div>
-      <p class="gallery-note">ملاحظة: الصور اللي بتضيفها هنا بتتحفظ على نفس الجهاز والمتصفح فقط. علشان تظهر لكل اللي بيفتحوا الرابط، هنحتاج نربط الموقع بتخزين سحابي في خطوة منفصلة.</p>
-    </section>
+      <div class="memory-meta">
+        <b>البداية</b>
+        <span>01.10.2026</span>
+      </div>
+    </div>
 
-    <section class="notes section" id="notes">
-      <div class="section-kicker">03 — A NOTE FOR YOU</div>
-      <div class="note-card"><span class="note-star">✳</span><div class="section-kicker">TO MARIAM, FROM ESSAM</div><h2>في وسط زحمة الدنيا،<br><em>إنتِ من أحلى تفاصيلها.</em></h2><p>يمكن الكلام ساعات ميكفيش، بس حبيت يكون لينا مكان نرجعله ونفتكر قد إيه اللحظات البسيطة بتفرق.</p><div class="signature">with love, Essam <span>♥</span></div></div>
-    </section>
+    <div class="memory-card">
+      <div class="memory-art art-sand">
+        <span>02</span>
+        <b>Little<br>things</b>
+        <i>✳</i>
+      </div>
+      <div class="memory-meta">
+        <b>تفاصيل صغيرة</b>
+        <span>لحظاتنا</span>
+      </div>
+    </div>
 
-    <section class="music-strip">
-      <div class="music-icon">♫</div><div><b>أغنيتنا</b><span>اختار الأغنية اللي بتحكي عنكم</span></div>
-      <a id="songLink" href="https://www.youtube.com/results?search_query=البدلة+والفستان" target="_blank" rel="noopener">افتح الأغنية ↗</a>
-    </section>
-  </main>
-  <footer><span>ESSAM <i>♥</i> MARIAM</span><span>MADE OF LITTLE MOMENTS · 2026</span></footer>
-  <script src="app.js"></script>
-<audio id="ourSong" src="our-song.mp3" autoplay loop></audio>
+    <div class="memory-card">
+      <div class="memory-art art-plum">
+        <span>03</span>
+        <b>Just<br>us</b>
+        <i>♥</i>
+      </div>
+      <div class="memory-meta">
+        <b>إحنا وبس</b>
+        <span>ذكريات خاصة</span>
+      </div>
+    </div>
+  </div>
 
-<button onclick="document.getElementById('ourSong').play()">
-  ▶ شغّل أغنيتنا
-</button>
+  <p class="gallery-note">
+    صورك الجديدة تظهر على الجهاز اللي أضافها فقط حاليًا.
+    هنحتاج تخزين سحابي علشان تظهر على جهاز مريم كمان.
+  </p>
+</section>
+
+<section class="notes section" id="notes">
+  <div class="section-kicker">03 — A NOTE FOR YOU</div>
+
+  <div class="note-card">
+    <span class="note-star">✳</span>
+    <div class="section-kicker">TO MARIAM, FROM ESSAM</div>
+
+    <h2>
+      في وسط زحمة الدنيا،<br>
+      <em>إنتِ من أحلى تفاصيلها.</em>
+    </h2>
+
+    <p>
+      يمكن الكلام ساعات ميكفيش،
+      بس حبيت يكون لينا مكان نرجعله
+      ونفتكر قد إيه اللحظات البسيطة بتفرق.
+    </p>
+
+    <div class="signature">with love, Essam ♥</div>
+  </div>
+</section>
+
+<section class="music-strip">
+  <div class="music-icon">♫</div>
+
+  <div>
+    <b>أغنيتنا الخاصة</b>
+    <span>Essam & Mariam</span>
+  </div>
+
+  <button id="playSong" class="upload-btn" type="button">
+    ▶ شغّل الأغنية
+  </button>
+</section>
+
+<audio id="ourSong" src="our-song.mp3" autoplay loop preload="auto"></audio>
+
+</main>
+
+<footer>
+  <span>ESSAM ♥ MARIAM</span>
+  <span>MADE OF LITTLE MOMENTS · 2026</span>
+</footer>
+
+<script src="app.js"></script>
 
 <script>
-  const song = document.getElementById('ourSong');
-  song.volume = 0.7;
-  song.play().catch(() => {
-    console.log("اضغط زر تشغيل الأغنية");
+const song = document.getElementById("ourSong");
+const playButton = document.getElementById("playSong");
+
+song.volume = 0.7;
+
+function playMusic() {
+  song.play().then(() => {
+    playButton.textContent = "Ⅱ إيقاف الأغنية";
+  }).catch(() => {
+    playButton.textContent = "▶ شغّل الأغنية";
   });
-</script></body>
+}
+
+playButton.addEventListener("click", () => {
+  if (song.paused) {
+    playMusic();
+  } else {
+    song.pause();
+    playButton.textContent = "▶ شغّل الأغنية";
+  }
+});
+
+window.addEventListener("load", () => {
+  playMusic();
+});
+</script>
+
+</body>
 </html>
